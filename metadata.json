@@ -1,0 +1,5 @@
+{
+  "name": "SurveillanceIntel AI",
+  "description": "Professional video surveillance analysis platform powered by Gemini 3 Pro. Features multi-agent person tracking, behavioral anomaly detection, and court-ready evidence compilation.",
+  "requestFramePermissions": []
+}
